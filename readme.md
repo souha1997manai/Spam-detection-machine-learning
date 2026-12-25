@@ -64,21 +64,3 @@ Trained on the `mail_data.csv` dataset inside a reproducible Scikit-learn `Pipel
 | *"hey we want to talk about our new online education offers that go to 40% off..."* | **HAM** | 4.51% | False negative (polite marketing tone) |
 
 ---
-
-## 🚀 Getting Started
-
-### 1. Clone the repository
-```bash
-git clone [https://github.com/YOUR_USERNAME/email-sms-spam-classifier.git](https://github.com/YOUR_USERNAME/email-sms-spam-classifier.git)
-cd email-sms-spam-classifier
-2. Install dependenciesBashpip install -r requirements.txt
-3. Run the FastAPI backendBashuvicorn app.main:app --reload
-The API will be live at http://127.0.0.1:8000 and Swagger UI at http://127.0.0.1:8000/docs.4. Launch the web interfaceDouble-click index.html to open it in your browser, paste any email or SMS message, and click Analyze Message.🔌 API UsageEndpoint: POST /predictRequest:{
-  "text": "URGENT! You won a free iPhone 15. Click here to claim now!"
-}
-Response (200 OK):{
-  "label": "SPAM",
-  "is_spam": true,
-  "spam_probability": 64.58
-}
-🔮 Future ImprovementsAdd N-grams (ngram_range=(1, 2)) to capture phrases like "40% off" and "claim now".Merge SMS data with modern email spam datasets for better generalization on marketing emails.Explore deep learning / Transformer models (e.g., BERT / DistilBERT) for stronger context awareness.Containerize the application with Docker and deploy to the cloud.
